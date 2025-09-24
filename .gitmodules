@@ -1,0 +1,16 @@
+[submodule "external/glmtools"]
+	path = external/glmtools
+	url = https://github.com/rsreger/glmtools.git
+	branch = glmapy
+[submodule "external/lmatools"]
+	path = external/lmatools
+	url = https://github.com/rsreger/lmatools.git
+	branch = glmapy
+[submodule "external/xlma-python"]
+	path = external/xlma-python
+	url = https://github.com/rsreger/xlma-python.git
+	branch = glmapy
+[submodule "external/glmlib"]
+	path = external/glmlib
+	url = https://github.com/rsreger/glmlib.git
+	branch = glmapy
